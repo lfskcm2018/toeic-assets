@@ -1,0 +1,100 @@
+{
+ "version": 1,
+ "repo": "lfskcm2018/toeic-assets",
+ "assets": "lc2027",
+ "releaseBase": "https://github.com/lfskcm2018/toeic-assets/releases/download/",
+ "dataCdnBase": "https://cdn.jsdelivr.net/gh/lfskcm2018/toeic-assets@main/lc2027/",
+ "dataRawBase": "https://raw.githubusercontent.com/lfskcm2018/toeic-assets/main/lc2027/",
+ "tests": [
+  {
+   "test": 1,
+   "tag": "lc2027-t01",
+   "sentences": 329,
+   "blanks": 663,
+   "dictVocab": 444,
+   "groups": 54,
+   "examImages": 11
+  },
+  {
+   "test": 2,
+   "tag": "lc2027-t02",
+   "sentences": 325,
+   "blanks": 641,
+   "dictVocab": 426,
+   "groups": 54,
+   "examImages": 11
+  },
+  {
+   "test": 3,
+   "tag": "lc2027-t03",
+   "sentences": 334,
+   "blanks": 656,
+   "dictVocab": 391,
+   "groups": 54,
+   "examImages": 11
+  },
+  {
+   "test": 4,
+   "tag": "lc2027-t04",
+   "sentences": 335,
+   "blanks": 626,
+   "dictVocab": 411,
+   "groups": 54,
+   "examImages": 11
+  },
+  {
+   "test": 5,
+   "tag": "lc2027-t05",
+   "sentences": 344,
+   "blanks": 621,
+   "dictVocab": 416,
+   "groups": 54,
+   "examImages": 11
+  },
+  {
+   "test": 6,
+   "tag": "lc2027-t06",
+   "sentences": 341,
+   "blanks": 627,
+   "dictVocab": 414,
+   "groups": 54,
+   "examImages": 11
+  },
+  {
+   "test": 7,
+   "tag": "lc2027-t07",
+   "sentences": 334,
+   "blanks": 634,
+   "dictVocab": 413,
+   "groups": 54,
+   "examImages": 11
+  },
+  {
+   "test": 8,
+   "tag": "lc2027-t08",
+   "sentences": 350,
+   "blanks": 652,
+   "dictVocab": 424,
+   "groups": 54,
+   "examImages": 11
+  },
+  {
+   "test": 9,
+   "tag": "lc2027-t09",
+   "sentences": 330,
+   "blanks": 626,
+   "dictVocab": 397,
+   "groups": 54,
+   "examImages": 11
+  },
+  {
+   "test": 10,
+   "tag": "lc2027-t10",
+   "sentences": 324,
+   "blanks": 640,
+   "dictVocab": 427,
+   "groups": 54,
+   "examImages": 11
+  }
+ ]
+}
