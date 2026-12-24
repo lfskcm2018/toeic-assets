@@ -96,5 +96,7 @@
    "groups": 54,
    "examImages": 11
   }
- ]
+ ],
+ "dictAudioDir": "dict-audio",
+ "dictAudioPattern": "dict-audio/t{test:02d}/{audio}"
 }
